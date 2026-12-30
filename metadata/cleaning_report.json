@@ -1,0 +1,211 @@
+{
+  "dialogue_gap_sec": 6.0,
+  "movies": [
+    {
+      "movie_id": "M1_Dangal",
+      "video_file": "Dangal (2016) x264 DesiPDvD AAC 2.0 Line-Audio ESub -DDR\\Dangal (2016) x264 DesiPDvD AAC 2.0 Line-Audio ESub -DDR.mkv",
+      "video_duration_sec": 9525.364,
+      "raw_cues": 1953,
+      "kept_utterances": 1919,
+      "dialogues": 186,
+      "skipped_promo_count": 1,
+      "skipped_promo": [
+        {
+          "orig_cue_id": 1,
+          "raw_start": "00:01:37,166",
+          "raw_end": "00:01:49,166",
+          "text_en": "Fixed and Synced by bozxphd. Enjoy The Flick."
+        }
+      ],
+      "skipped_excluded_count": 33,
+      "skipped_excluded_reason": "Scene missing from DesiPDvD rip at INTERMISSION card",
+      "skipped_excluded_range": [
+        958,
+        990
+      ],
+      "skipped_empty_count": 0,
+      "skipped_oob_count": 0,
+      "skipped_oob": [],
+      "repaired_ends_count": 0,
+      "repaired_ends": []
+    },
+    {
+      "movie_id": "M2_Sultan",
+      "video_file": "Sultan.2016.720p.BluRay.x264.Hindi.AAC-ETRG\\Sultan.2016.720p.BluRay.x264.Hindi.AAC-ETRG.mp4",
+      "video_duration_sec": 10166.932,
+      "raw_cues": 2061,
+      "kept_utterances": 2049,
+      "dialogues": 154,
+      "skipped_promo_count": 12,
+      "skipped_promo": [
+        {
+          "orig_cue_id": 1,
+          "raw_start": "00:00:00,000",
+          "raw_end": "00:00:15,000",
+          "text_en": "Fixed and Synced by Burg Beacon"
+        },
+        {
+          "orig_cue_id": 82,
+          "raw_start": "00:06:19,595",
+          "raw_end": "00:06:32,095",
+          "text_en": ".rsanh Balyvvdyha proudly presenting the Www.Bollywoodiha.Com"
+        },
+        {
+          "orig_cue_id": 88,
+          "raw_start": "00:07:18,371",
+          "raw_end": "00:07:30,871",
+          "text_en": "Translation: Research and hearing Karim Khan, Saman Kiani and Magic"
+        },
+        {
+          "orig_cue_id": 272,
+          "raw_start": "00:20:45,677",
+          "raw_end": "00:20:58,677",
+          "text_en": ": Instagram, the media cable channel Balyvvdyha Instagram.Com/BollywoodihaOfficial Telegram.me/BollywoodihaOfficial"
+        },
+        {
+          "orig_cue_id": 722,
+          "raw_start": "00:50:30,516",
+          "raw_end": "00:50:38,516",
+          "text_en": "Instagram.Com/BollywoodihaOfficial"
+        },
+        {
+          "orig_cue_id": 1078,
+          "raw_start": "01:20:42,999",
+          "raw_end": "01:20:55,499",
+          "text_en": "Balyvvdyha media, for reference only Persian Bollywood Translators: Magic, Kareem Khan and Saman Kiani"
+        },
+        {
+          "orig_cue_id": 1450,
+          "raw_start": "01:50:02,365",
+          "raw_end": "01:50:12,365",
+          "text_en": ": Instagram, the media cable channel Balyvvdyha Instagram.Com/BollywoodihaOfficial Telegram.me/BollywoodihaOfficial"
+        },
+        {
+          "orig_cue_id": 1951,
+          "raw_start": "02:34:30,156",
+          "raw_end": "02:34:40,156",
+          "text_en": ": Instagram, the media cable channel Balyvvdyha Instagram.Com/BollywoodihaOfficial Telegram.me/BollywoodihaOfficial"
+        },
+        {
+          "orig_cue_id": 1990,
+          "raw_start": "02:39:59,300",
+          "raw_end": "02:40:11,300",
+          "text_en": "Presented by Media Balyvvdyha wWw.Bollywoodiha.Com"
+        },
+        {
+          "orig_cue_id": 2000,
+          "raw_start": "02:42:38,699",
+          "raw_end": "02:42:52,699",
+          "text_en": "Translation: Research and hearing Saman Kiani, Karim Khan and Magic"
+        },
+        {
+          "orig_cue_id": 2013,
+          "raw_start": "02:45:33,894",
+          "raw_end": "02:45:38,894",
+          "text_en": "* Videos will continue until the end of the visit * Www.Bollywoodiha.Com"
+        },
+        {
+          "orig_cue_id": 2061,
+          "raw_start": "02:49:21,578",
+          "raw_end": "02:49:28,578",
+          "text_en": "First Edited Version in English By Burg Beacon"
+        }
+      ],
+      "skipped_excluded_count": 0,
+      "skipped_excluded_reason": "",
+      "skipped_excluded_range": null,
+      "skipped_empty_count": 0,
+      "skipped_oob_count": 0,
+      "skipped_oob": [],
+      "repaired_ends_count": 12,
+      "repaired_ends": [
+        {
+          "orig_cue_id": 179,
+          "raw_start": "00:15:10,400",
+          "bad_end": "03:23:35,000",
+          "repaired_end": "00:15:11,928",
+          "text_en": "Come see Aynur"
+        },
+        {
+          "orig_cue_id": 261,
+          "raw_start": "00:19:48,580",
+          "bad_end": "14:13:26,000",
+          "repaired_end": "00:19:51,150",
+          "text_en": "Ok, ok,"
+        },
+        {
+          "orig_cue_id": 338,
+          "raw_start": "00:25:13,622",
+          "bad_end": "04:42:34,000",
+          "repaired_end": "00:25:16,900",
+          "text_en": "Otherwise one otherwise Mybrdsh"
+        },
+        {
+          "orig_cue_id": 580,
+          "raw_start": "00:41:26,958",
+          "bad_end": "08:27:57,000",
+          "repaired_end": "00:41:29,422",
+          "text_en": "Just hand"
+        },
+        {
+          "orig_cue_id": 700,
+          "raw_start": "00:49:17,356",
+          "bad_end": "05:59:50,000",
+          "repaired_end": "00:49:20,856",
+          "text_en": "Dkhtrshh friend or Bjy say?"
+        },
+        {
+          "orig_cue_id": 742,
+          "raw_start": "00:52:15,030",
+          "bad_end": "05:25:04,000",
+          "repaired_end": "00:52:16,890",
+          "text_en": "I'm not kidding"
+        },
+        {
+          "orig_cue_id": 851,
+          "raw_start": "01:02:12,489",
+          "bad_end": "04:52:36,000",
+          "repaired_end": "01:02:15,989",
+          "text_en": "I struggle"
+        },
+        {
+          "orig_cue_id": 856,
+          "raw_start": "01:02:28,180",
+          "bad_end": "11:19:30,000",
+          "repaired_end": "01:02:31,680",
+          "text_en": "Sultan, Sultan"
+        },
+        {
+          "orig_cue_id": 1054,
+          "raw_start": "01:18:38,881",
+          "bad_end": "12:25:13,000",
+          "repaired_end": "01:18:42,381",
+          "text_en": "Sultan Nero"
+        },
+        {
+          "orig_cue_id": 1194,
+          "raw_start": "01:30:29,030",
+          "bad_end": "10:07:00,000",
+          "repaired_end": "01:30:31,553",
+          "text_en": "My dad told me that the Sultan was born wrestlers."
+        },
+        {
+          "orig_cue_id": 1481,
+          "raw_start": "01:53:07,314",
+          "bad_end": "04:40:38,000",
+          "repaired_end": "01:53:10,814",
+          "text_en": "He's all think twice champion to win"
+        },
+        {
+          "orig_cue_id": 1759,
+          "raw_start": "02:15:17,011",
+          "bad_end": "00:00:46,874",
+          "repaired_end": "02:15:20,191",
+          "text_en": "Well, what do we got?"
+        }
+      ]
+    }
+  ],
+  "total_utterances": 3968,
+  "total_dialogues": 340
+}

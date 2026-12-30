@@ -1,0 +1,28 @@
+# Large raw movie files and torrent leftovers
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.wav
+*.flac
+*.mp3
+*.dat
+~uTorrentPartFile_*
+
+# Generated clips, archives, and caches
+clips/
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Private chat exports
++91 94165 52005/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.xlsx
